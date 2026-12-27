@@ -31,6 +31,25 @@ I hold a First-Class BSc (Hons) in Computer Science (Artificial Intelligence), w
 
 My research investigates the challenges of effective human supervision and explores evidence-based approaches to improving human decision-making in autonomous AI systems.
 
+## Featured Projects
+
+### [AI Oversight Demos](https://github.com/Hawamdeh90/AI-Oversight-Demos)
+
+[![Automated Tests](https://github.com/Hawamdeh90/AI-Oversight-Demos/actions/workflows/tests.yml/badge.svg)](https://github.com/Hawamdeh90/AI-Oversight-Demos/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+An open-source educational project demonstrating practical human oversight mechanisms in simulated AI systems.
+
+- Human-in-the-loop approval workflow
+- Automated software testing
+- Continuous integration using GitHub Actions
+- Independent verification and uncertainty-awareness demonstrations planned
+
+### [CO2 Concentration Logging System](https://github.com/Hawamdeh90/CO2-Concentration-Logging-System)
+
+A client-server application developed to support environmental researchers in collecting and documenting CO2 concentration measurements.
+
 ## Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -41,6 +60,8 @@ My research investigates the challenges of effective human supervision and explo
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 ## Education
 
