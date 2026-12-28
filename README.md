@@ -44,7 +44,7 @@ An open-source educational project demonstrating practical human oversight mecha
 - Human-in-the-loop approval workflow
 - Automated software testing
 - Continuous integration using GitHub Actions
-- Independent verification and uncertainty-awareness demonstrations planned
+- Interactive demonstrations of human approval, uncertainty-aware review, and independent document-integrity verification
 
 ### [CO2 Concentration Logging System](https://github.com/Hawamdeh90/CO2-Concentration-Logging-System)
 
