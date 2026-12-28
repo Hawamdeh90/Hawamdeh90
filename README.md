@@ -48,7 +48,7 @@ An open-source educational project demonstrating practical human oversight mecha
 
 ### [CO2 Concentration Logging System](https://github.com/Hawamdeh90/CO2-Concentration-Logging-System)
 
-A client-server application developed to support environmental researchers in collecting and documenting CO2 concentration measurements.
+A Java client-server prototype for timestamped environmental data collection, demonstrating TCP networking, concurrent request handling and structured CSV logging. An earlier software-engineering project that provides transferable foundations for reliable systems and verification research.
 
 ## Technical Skills
 
