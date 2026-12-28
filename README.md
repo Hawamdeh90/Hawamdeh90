@@ -50,6 +50,10 @@ An open-source educational project demonstrating practical human oversight mecha
 
 A Java client-server prototype for timestamped environmental data collection, demonstrating TCP networking, concurrent request handling and structured CSV logging. An earlier software-engineering project that provides transferable foundations for reliable systems and verification research.
 
+### [RentMyCaravan – Portfolio Edition](https://github.com/Hawamdeh90/RentMyCaravan-Portfolio)
+
+A refreshed educational web-development project demonstrating responsive interfaces, relational SQLite storage, authentication, listing ownership and automated testing. Rebuilt from my earlier Web Design & Databases coursework using Node.js and synthetic listings.
+
 ## Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
