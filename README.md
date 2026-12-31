@@ -46,6 +46,12 @@ An open-source educational project demonstrating practical human oversight mecha
 - Continuous integration using GitHub Actions
 - Interactive demonstrations of human approval, uncertainty-aware review, and independent document-integrity verification
 
+### [GP AI Lab — BSc Dissertation Portfolio](https://github.com/Hawamdeh90/GP-AI-Decision-Support)
+
+[![CI](https://github.com/Hawamdeh90/GP-AI-Decision-Support/actions/workflows/ci.yml/badge.svg)](https://github.com/Hawamdeh90/GP-AI-Decision-Support/actions/workflows/ci.yml)
+
+A full-stack educational decision-support sandbox developed from my BSc AI dissertation and refreshed for reproducibility. Features transparent rule-based feedback, learner–AI agreement analytics, role-based access and measured offline ML baselines on synthetic cases. Not for clinical use.
+
 ### [CO2 Concentration Logging System](https://github.com/Hawamdeh90/CO2-Concentration-Logging-System)
 
 A Java client-server prototype for timestamped environmental data collection, demonstrating TCP networking, concurrent request handling and structured CSV logging. An earlier software-engineering project that provides transferable foundations for reliable systems and verification research.
