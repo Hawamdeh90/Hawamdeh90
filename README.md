@@ -39,7 +39,7 @@ My research investigates the challenges of effective human supervision and explo
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-An open-source educational project demonstrating practical human oversight mechanisms in simulated AI systems.
+I built this open-source educational project to demonstrate practical human oversight mechanisms in simulated AI systems.
 
 - Human-in-the-loop approval workflow
 - Automated software testing
@@ -50,15 +50,15 @@ An open-source educational project demonstrating practical human oversight mecha
 
 [![CI](https://github.com/Hawamdeh90/GP-AI-Decision-Support/actions/workflows/ci.yml/badge.svg)](https://github.com/Hawamdeh90/GP-AI-Decision-Support/actions/workflows/ci.yml)
 
-A full-stack educational decision-support sandbox developed from my BSc AI dissertation and refreshed for reproducibility. Features transparent rule-based feedback, learner–AI agreement analytics, role-based access and measured offline ML baselines on synthetic cases. Not for clinical use.
+My BSc AI dissertation project explores transparent AI-assisted diagnostic reasoning in an educational setting. This portfolio edition includes rule-based feedback, learner–AI agreement analytics, role-based access and reproducible offline ML baselines on synthetic cases. Not for clinical use.
 
 ### [CO2 Concentration Logging System](https://github.com/Hawamdeh90/CO2-Concentration-Logging-System)
 
-A Java client-server prototype for timestamped environmental data collection, demonstrating TCP networking, concurrent request handling and structured CSV logging. An earlier software-engineering project that provides transferable foundations for reliable systems and verification research.
+An earlier Java project in which I explored TCP networking, concurrent request handling and timestamped environmental data collection through structured CSV logs.
 
 ### [RentMyCaravan – Portfolio Edition](https://github.com/Hawamdeh90/RentMyCaravan-Portfolio)
 
-A refreshed educational web-development project demonstrating responsive interfaces, relational SQLite storage, authentication, listing ownership and automated testing. Rebuilt from my earlier Web Design & Databases coursework using Node.js and synthetic listings.
+A redesigned version of my Web Design & Databases coursework, using Node.js, SQLite and fictional listings to demonstrate responsive design, authentication, listing ownership and automated testing.
 
 ## Technical Skills
 
